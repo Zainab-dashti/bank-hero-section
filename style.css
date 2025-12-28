@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #141028;
+    color: aliceblue;
+    font-family:  "Comic Relief", system-ui;
+    height: 980px;
+
+}
+ul{
+    list-style:none ;
+    display: flex;
+    font-size: 12px;
+    font-weight: bolder;
+}
+.one{
+margin-left: 190px;
+    margin-top: -30px; 
+    
+}
+.join{
+    margin-left: 150px;
+    border: 1px solid white;
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-top: -40px;
+    
+}
+b{
+    color: blue;
+}
+h1{
+    margin-left: 25px;
+    margin-top: 10px;
+    font-size: 40px;
+}
+span{
+    color: blue;
+    
+}
+.h{
+    margin-left: 25px;
+    margin-top: 30px;
+    font-weight: bolder;
+    font-size: 45px;
+}
+p{
+    margin-left:28px ;
+}
+button{
+    margin-bottom: -400px;
+    margin-left: 20px;
+    margin-right: 400px;
+    background-color: blue;
+    padding: 10px 30px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    color: aliceblue;
+}
+img{
+    margin-left: 850px;
+    width: 320px;
+    margin-top: -300px;
+}
+.hea{
+    margin-left: 450px;
+}
+.p{
+    color: grey;
+    margin-left:300px ;
+}
+.head{
+    margin-top: 100px;
+}
